@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="primary">#3A8DFF</color>
+    <color name="primary_dark">#2A74F5</color>
+    <color name="primary_light">#79B8FF</color>
+    <color name="bg">#79B8FF</color>
+
+    <color name="secondary">#63A9FF</color>
+
+    <color name="background">#F5F9FF</color>
+
+    <color name="surface">#FFFFFF</color>
+
+    <color name="card">#F8FBFF</color>
+
+    <color name="button">#2B4678DD</color>
+
+    <color name="button_pressed">#DCEBFF</color>
+
+    <color name="button_blue">#3793FF</color>
+
+    <color name="textPrimary">#2D2D2D</color>
+
+    <color name="textSecondary">#777777</color>
+
+    <color name="iconColor">#4F6C92</color>
+
+    <color name="divider">#E3EBF8</color>
+
+    <color name="success">#00C853</color>
+
+    <color name="error">#FF5252</color>
+
+    <color name="white">#FFFFFF</color>
+
+    <color name="black">#000000</color>
+
+</resources>
